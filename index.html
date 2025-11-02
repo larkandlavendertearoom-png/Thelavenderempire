@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Lavender Empire - Luxury Group INC.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/ll-logo-main.png" alt="Lark & Lavender Luxury Group INC. Logo">
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="our-story.html">Our Story</a></li>
+                    <li><a href="our-empire.html">Our Empire</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#" class="user-icon"><img src="images/user-icon.svg" alt="User Account"></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-background"></div> <div class="hero-content">
+                <img src="images/ll-logo-main-hero.png" alt="Lark & Lavender Luxury Group INC. Logo" class="hero-main-logo">
+                <h1>Crafting Experiences. Building Legacies.</h1>
+                <p>Explore our world of luxury ventures, designed for community and charm.</p>
+                <div class="hero-buttons">
+                    <a href="our-story.html" class="btn primary-btn">DISCOVER OUR STORY</a>
+                    <a href="our-empire.html" class="btn secondary-btn">EXPLORE OUR EMPIRE</a>
+                </div>
+            </div>
+        </section>
+
+        </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> TheLavenderEmpire.com</p>
+            <p class="tagline">Where Luxury Meets Charm. One Community at a Time.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><img src="images/icon-facebook.svg" alt="Facebook"></a>
+                <a href="#" aria-label="Instagram"><img src="images/icon-instagram.svg" alt="Instagram"></a>
+                <a href="#" aria-label="LinkedIn"><img src="images/icon-linkedin.svg" alt="LinkedIn"></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+  /* Basic Resets & Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f8f8; /* Light background */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Header Styling */
+header {
+    background-color: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 60px; /* Adjust as needed for your logo */
+}
+
+nav ul {
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: #4A2E67; /* Lavender dark tone */
+    font-size: 1.1em;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #7B4C93; /* Lighter lavender tone */
+}
+
+.user-icon img {
+    height: 24px; /* Adjust size */
+    vertical-align: middle;
+}
+
+/* Hero Section Styling */
+#hero {
+    position: relative;
+    height: 70vh; /* Viewport height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    overflow: hidden; /* Ensures background doesn't overflow */
+}
+
+.hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('images/hero-bg.jpg') no-repeat center center/cover; /* Replace with your desired background image */
+    filter: brightness(0.7); /* Darken background for text readability */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.hero-main-logo {
+    width: 250px; /* Adjust size for the hero logo */
+    margin-bottom: 20px;
+}
+
+#hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3em;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+#hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    font-weight: 300;
+}
+
+.hero-buttons .btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 0 10px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.primary-btn {
+    background-color: #B5A1D6; /* Your light lavender/purple */
+    color: #fff;
+    border: 1px solid #B5A1D6;
+}
+
+.primary-btn:hover {
+    background-color: #A28FC4;
+    border-color: #A28FC4;
+}
+
+.secondary-btn {
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.secondary-btn:hover {
+    background-color: #fff;
+    color: #4A2E67;
+}
+
+
+/* Footer Styling */
+footer {
+    background-color: #4A2E67; /* Dark lavender/purple */
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+}
+
+footer .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+footer p {
+    margin-bottom: 10px;
+}
+
+footer .tagline {
+    font-style: italic;
+    font-size: 0.9em;
+    opacity: 0.8;
+}
+
+.social-links a {
+    margin: 0 10px;
+    display: inline-block;
+}
+
+.social-links img {
+    height: 24px; /* Adjust size */
+    filter: invert(1); /* Makes icons white */
+}
+
+/* Responsive Design (Basic) */
+@media (max-width: 768px) {
+    header .container {
+        flex-direction: column;
+    }
+    nav ul {
+        margin-top: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    nav ul li {
+        margin: 5px 15px;
+    }
+    #hero h1 {
+        font-size: 2em;
+    }
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .hero-buttons .btn {
+        margin: 0;
+    }
+}
+  document.addEventListener('DOMContentLoaded', function() {
+    // Automatically update current year in the footer
+    const currentYearSpan = document.getElementById('current-year');
+    if (currentYearSpan) {
+        currentYearSpan.textContent = new Date().getFullYear();
+    }
+
+    // Add more JavaScript for interactive elements here later
+    // For example, mobile menu toggles, form submissions, or the "flipping card" effect
+});
+  
+</html>
